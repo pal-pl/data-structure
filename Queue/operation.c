@@ -5,6 +5,7 @@
 typedef int ElemType;
 typedef struct
 {
+    // 增加啊一个注释
     ElemType data[MAXSIZE];
     int front;
     int rear;
